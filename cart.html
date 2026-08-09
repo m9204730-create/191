@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Кошик — SportZone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Condensed:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="topbar container">
+<a class="logo" href="index.html" aria-label="SportZone"><img src="image/ChatGPT Image 20 июл. 2026 г., 20_06_59 — копия.png" alt="SportZone"></a>
+<form class="search" data-search>
+<span>⌕</span>
+<input placeholder="Пошук за товаром, категорією чи брендом">
+<button>Пошук</button>
+</form>
+<div class="header-icons">
+<a>♙</a>
+<a>♡</a>
+<a class="cart-link" href="cart.html">🛒<b class="cart-count">0</b>
+</a>
+</div>
+</div>
+<nav class="main-nav container">
+<a href="index.html">Головна</a>
+<a href="catalog.html">Каталог</a>
+<a href="catalog.html?category=women">Жінки</a>
+<a href="catalog.html?category=men">Чоловіки</a>
+<a href="catalog.html?category=kids">Діти</a>
+<a href="catalog.html?category=equipment">Спорядження</a>
+<a href="catalog.html?sale=1">Розпродаж</a>
+</nav>
+</header>
+<main class="cart-page">
+<div class="container">
+<div class="breadcrumbs">Головна / Кошик</div>
+<h1>Кошик</h1>
+<div class="cart-layout">
+<section class="cart-list" data-cart-list>
+</section>
+<aside class="cart-summary">
+<h3>Разом</h3>
+<div class="summary-row">
+<span>Товари</span>
+<span data-total>0 ₴</span>
+</div>
+<div class="summary-row">
+<span>Доставка</span>
+<span>Безкоштовно</span>
+</div>
+<div class="summary-row summary-total">
+<span>До сплати</span>
+<span data-total>0 ₴</span>
+</div>
+<button class="button checkout" type="button">Оформити замовлення</button>
+<form id="orderForm" class="checkout-form" method="POST" hidden>
+<h3>Оформлення замовлення</h3>
+<label>Ваше ім'я<input type="text" id="userName" name="userName" placeholder="Введіть ваше ім'я" required minlength="2"></label>
+<label>Телефон<input type="tel" id="userPhone" name="userPhone" placeholder="+380 XX XXX XX XX" required pattern="[+0-9 ()-]{10,}"></label>
+<label>E-mail<input type="email" name="email" placeholder="your@email.com" required></label>
+<label>Адреса доставки<textarea name="address" placeholder="Місто, вулиця, будинок" required></textarea></label>
+<fieldset><legend>Спосіб оплати</legend><label><input type="radio" name="payment" value="cash" checked> Готівкою при отриманні</label><label><input type="radio" name="payment" value="card"> Карткою онлайн</label></fieldset>
+<button class="button" type="submit">Підтвердити замовлення</button>
+</form>
+</aside>
+</div>
+</div>
+</main>
+<script src="script.js">
+</script>
+</body>
+</html>

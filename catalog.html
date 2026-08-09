@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Каталог — SportZone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Condensed:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="topbar container">
+<a class="logo" href="index.html" aria-label="SportZone"><img src="image/ChatGPT Image 20 июл. 2026 г., 20_06_59 — копия.png" alt="SportZone"></a>
+<form class="search" data-search>
+<span>⌕</span>
+<input placeholder="Пошук за товаром, категорією чи брендом">
+<button>Пошук</button>
+</form>
+<div class="header-icons">
+<a>♙</a>
+<a>♡</a>
+<a class="cart-link" href="cart.html">🛒<b class="cart-count">0</b>
+</a>
+</div>
+</div>
+<nav class="main-nav container">
+<a href="index.html">Головна</a>
+<a href="catalog.html">Спорт</a>
+<a href="catalog.html?category=women">Жінки</a>
+<a href="catalog.html?category=men">Чоловіки</a>
+<a href="catalog.html?category=kids">Діти</a>
+<a href="catalog.html?category=accessories">Аксесуари</a>
+<a href="catalog.html?category=equipment">Спорядження</a>
+<a class="new" href="catalog.html?new=1">◇ Новинки</a>
+<a href="catalog.html?sale=1">Розпродаж</a>
+</nav>
+</header>
+<main class="catalog-page">
+<div class="container">
+<div class="breadcrumbs">Головна / Каталог</div>
+<div class="catalog-layout">
+<aside class="filter-box">
+<h3>Фільтри</h3>
+<div class="filter-group">
+<b>Категорія</b>
+<label>
+<input type="checkbox" data-filter-category="women"> Жіночий одяг</label>
+<label>
+<input type="checkbox" data-filter-category="men"> Чоловічий одяг</label>
+<label>
+<input type="checkbox" data-filter-category="kids"> Дитячі товари</label>
+<label>
+<input type="checkbox" data-filter-category="shoes"> Взуття</label>
+<label>
+<input type="checkbox" data-filter-category="equipment"> Спорядження</label>
+</div>
+<div class="filter-group">
+<b>Бренд</b>
+<label>
+<input type="checkbox" data-filter-brand="NIKE"> Nike</label>
+<label>
+<input type="checkbox" data-filter-brand="ADIDAS"> adidas</label>
+<label>
+<input type="checkbox" data-filter-brand="AQUASTIC"> Aquastic</label>
+<label>
+<input type="checkbox" data-filter-brand="THE NORTH FACE"> The North Face</label>
+</div>
+<div class="filter-group">
+<b>Ціна</b>
+<label>
+<input type="checkbox" data-filter-price="under-2000"> До 2 000 ₴</label>
+<label>
+<input type="checkbox" data-filter-price="over-2000"> Від 2 000 ₴</label>
+</div>
+</aside>
+<section class="catalog-products">
+<div class="catalog-head">
+<div>
+<h1>Каталог товарів</h1>
+<span class="product-brand">Знайдено 48 товарів</span>
+</div>
+<select class="sort">
+<option>Спочатку популярні</option>
+<option>Від дешевих</option>
+<option>Від дорогих</option>
+</select>
+</div>
+<div class="product-grid" data-products>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer>
+<div class="container footer-grid">
+<div>
+<a class="logo" href="index.html" aria-label="SportZone"><img src="image/ChatGPT Image 20 июл. 2026 г., 20_06_59 — копия.png" alt="SportZone"></a>
+<p>Твій простір для спорту та активного життя.</p>
+</div>
+<div>
+<b>Покупцям</b>
+<a href="catalog.html">Каталог</a>
+</div>
+<div>
+<b>Контакти</b>
+<a href="tel:0800000000">0 800 000 000</a>
+</div>
+</div>
+</footer>
+<script src="script.js">
+</script>
+</body>
+</html>

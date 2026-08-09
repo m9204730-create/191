@@ -1,0 +1,22 @@
+[
+  {"id":1,"brand":"NIKE","name":"Кросівки для бігу Pegasus 41","price":4999,"old":5999,"tag":"−17%","image":"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80","keywords":"біг кросівки спорт"},
+  {"id":2,"brand":"AQUASTIC","name":"Жилет для плавання Flow","price":2899,"tag":"Новинка","image":"https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=700&q=80","keywords":"плавання спорт"},
+  {"id":3,"brand":"ADIDAS","name":"Спортивний костюм Essentials","price":3299,"old":4099,"tag":"−20%","image":"https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=700&q=80","keywords":"костюм одяг тренування"},
+  {"id":4,"brand":"THE NORTH FACE","name":"Рюкзак Borealis 28 л","price":3699,"image":"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80","keywords":"рюкзак аксесуари туризм"},
+  {"id":5,"brand":"PUMA","name":"Футболка RS-X для тренувань","price":1299,"image":"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80","keywords":"футболка одяг тренування"},
+  {"id":6,"brand":"JOMA","name":"Футбольний м’яч Pro Match","price":1599,"tag":"Хіт","image":"https://images.unsplash.com/photo-1614632537190-23e4146777db?auto=format&fit=crop&w=700&q=80","keywords":"футбол м'яч спорт"},
+  {"id":7,"brand":"REIMA","name":"Дитяча куртка для активного руху","price":2499,"old":3199,"tag":"−22%","image":"https://images.unsplash.com/photo-1519278409-1f56f8f6e0a4?auto=format&fit=crop&w=700&q=80","keywords":"діти куртка одяг"},
+  {"id":8,"brand":"KARRIMOR","name":"Туристичний намет Alpine 2","price":5799,"tag":"Новинка","image":"https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=80","keywords":"намет туризм спорядження"},
+  {"id":9,"brand":"NIKE","name":"Спортивні шкарпетки Everyday 3 пари","price":599,"image":"https://images.unsplash.com/photo-1582966772680-860e372bb558?auto=format&fit=crop&w=700&q=80","keywords":"шкарпетки аксесуари"},
+  {"id":10,"brand":"ADIDAS","name":"Боксерські рукавички Speed 100","price":2199,"tag":"Хіт","image":"https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=700&q=80","keywords":"бокс єдиноборства рукавички"},
+  {"id":11,"brand":"VENUM","name":"Шолом для боксу Elite","price":2899,"image":"https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=700&q=80","keywords":"бокс єдиноборства шолом"},
+  {"id":12,"brand":"GREEN HILL","name":"Кімоно для карате Kata","price":1899,"image":"https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=700&q=80","keywords":"карате кімоно єдиноборства"},
+  {"id":13,"brand":"MOOTO","name":"Добок для тхеквондо Basic","price":2299,"tag":"Новинка","image":"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=80","keywords":"тхеквондо єдиноборства"},
+  {"id":14,"brand":"ADIDAS","name":"Захист гомілки для тхеквондо","price":1199,"image":"https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=80","keywords":"тхеквондо карате захист"},
+  {"id":15,"brand":"EVERLAST","name":"Бинти для боксу 4 м","price":399,"image":"https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=80","keywords":"бокс бинти єдиноборства"},
+  {"id":16,"brand":"DOMYOS","name":"Килимок для йоги Comfort","price":899,"image":"https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=700&q=80","keywords":"йога пілатес фітнес"},
+  {"id":17,"brand":"SALOMON","name":"Палиці для скандинавської ходьби","price":1799,"image":"https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=80","keywords":"туризм спорт аксесуари"},
+  {"id":18,"brand":"ARENA","name":"Окуляри для плавання Tracks","price":799,"image":"https://images.unsplash.com/photo-1530137073520-4f2f14186ff1?auto=format&fit=crop&w=700&q=80","keywords":"плавання окуляри аксесуари"},
+  {"id":19,"brand":"PUMA","name":"Спортивна пляшка Training","price":499,"image":"https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=700&q=80","keywords":"пляшка аксесуари фітнес"},
+  {"id":20,"brand":"NIKE","name":"Дитячі шкарпетки Sport 3 пари","price":449,"image":"https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=700&q=80","keywords":"шкарпетки діти аксесуари"}
+]
