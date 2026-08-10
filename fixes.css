@@ -10,13 +10,13 @@
 @media (max-width:700px) { .product-grid,.catalog-products .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap:12px; } .product-image { aspect-ratio:1 / 1.12; } .product-info { min-height:105px; padding:10px; } }
 
 .products-section .product-grid { grid-template-columns:repeat(4,minmax(0,270px)); justify-content:space-between; }
-.catalog-products .product-grid { grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
+.catalog-products .product-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+@media (max-width:1050px) { .catalog-products .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 .logo { display:block; width:205px; height:54px; overflow:hidden; background:transparent; border-radius:0; letter-spacing:0; }
 .logo img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; filter:invert(1) hue-rotate(210deg); mix-blend-mode:multiply; }
 .footer-grid .logo { width:172px; height:46px; }
 @media (max-width:700px) { .products-section .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); justify-content:normal; } .logo { width:166px; height:44px; } .footer-grid .logo { width:166px; height:44px; } }
 
-/* Випадаюче меню прив'язане до свого пункту навігації. */
 @media (min-width:1051px) {
   .nav-item { position:relative; }
   .mega-menu { top:73px; left:0; transform:translateY(-8px); }
@@ -26,7 +26,6 @@
   .brands-only { left:0; right:auto; }
 }
 
-/* Підказки пошуку на головній сторінці. */
 .search { position:relative; }
 .search-results { position:absolute; top:calc(100% + 6px); left:0; right:0; z-index:60; display:none; max-height:360px; overflow:auto; padding:7px; background:#fff; border:1px solid var(--line); border-radius:5px; box-shadow:0 14px 30px rgba(24,39,57,.16); }
 .search-results.is-visible { display:block; }
@@ -53,8 +52,8 @@
 .sizes button:focus-visible { outline:3px solid rgba(242,81,34,.35); outline-offset:2px; }
 .account-icon { display:inline-grid; place-items:center; width:32px; height:32px; }
 .account-icon svg { width:27px; height:27px; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; }
+.sizes.sizes-ounces button { width:64px; }
 
-/* Адаптація для телефонів: елементи мають зручний розмір, а контент не виходить за екран. */
 @media (max-width:700px) {
   html { -webkit-text-size-adjust:100%; }
   body { overflow-x:hidden; }

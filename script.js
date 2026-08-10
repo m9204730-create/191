@@ -6,7 +6,7 @@ let products=[
  {id:4,brand:'THE NORTH FACE',name:'Рюкзак Borealis 28 л',price:3699,image:'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80'},
  {id:5,brand:'PUMA',name:'Футболка RS-X для тренувань',price:1299,image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80'},
  {id:6,brand:'JOMA',name:'Футбольний м’яч Pro Match',price:1599,tag:'Хіт',image:'https://images.unsplash.com/photo-1614632537190-23e4146777db?auto=format&fit=crop&w=700&q=80'},
- {id:7,brand:'REIMA',name:'Дитяча куртка для активного руху',price:2499,old:3199,tag:'−22%',image:'https://images.unsplash.com/photo-1519278409-1f56f8f6e0a4?auto=format&fit=crop&w=700&q=80'},
+ {id:7,brand:'REIMA',name:'Дитяча куртка для активного руху',price:2499,old:3199,tag:'−22%',image:'https://sportano.ua/img/986c30c27a3d26a3ee16c136f92f4ff5/6/4/6438557373218_40-jpg/kurtka-gibridna-ditjacha-reima-vaeltava-black-2082837.jpg'},
  {id:8,brand:'KARRIMOR',name:'Туристичний намет Alpine 2',price:5799,tag:'Новинка',image:'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=80'},
  {id:9,brand:'NIKE',name:'Спортивні шкарпетки Everyday 3 пари',price:599,keywords:'шкарпетки аксесуари',image:'https://images.unsplash.com/photo-1582966772680-860e372bb558?auto=format&fit=crop&w=700&q=80'},
  {id:10,brand:'ADIDAS',name:'Боксерські рукавички Speed 100',price:2199,keywords:'бокс єдиноборства рукавички',tag:'Хіт',image:'https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=700&q=80'},
@@ -17,9 +17,10 @@ let products=[
  {id:15,brand:'EVERLAST',name:'Бинти для боксу 4 м',price:399,keywords:'бокс бинти єдиноборства',image:'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=80'},
  {id:16,brand:'DOMYOS',name:'Килимок для йоги Comfort',price:899,keywords:'йога пілатес фітнес килимок',image:'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=700&q=80'},
  {id:17,brand:'SALOMON',name:'Палиці для скандинавської ходьби',price:1799,keywords:'туризм спорт аксесуари',image:'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=80'},
- {id:18,brand:'ARENA',name:'Окуляри для плавання Tracks',price:799,keywords:'плавання окуляри аксесуари',image:'https://images.unsplash.com/photo-1530137073520-4f2f14186ff1?auto=format&fit=crop&w=700&q=80'},
+ {id:18,brand:'ARENA',name:'Окуляри для плавання Tracks',price:799,keywords:'плавання окуляри аксесуари',image:'https://sportano.ua/img/986c30c27a3d26a3ee16c136f92f4ff5/3/4/3468333251099_40-jpg/okuljari-dlja-plavannja-arena-tracks-black-smoke-black-400393.jpg'},
  {id:19,brand:'PUMA',name:'Спортивна пляшка Training',price:499,keywords:'пляшки аксесуари фітнес',image:'https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=700&q=80'},
- {id:20,brand:'NIKE',name:'Дитячі шкарпетки Sport 3 пари',price:449,keywords:'шкарпетки діти дитячі аксесуари',image:'https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=700&q=80'}
+ {id:20,brand:'NIKE',name:'Дитячі шкарпетки Sport 3 пари',price:449,keywords:'шкарпетки діти дитячі аксесуари',image:'https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=700&q=80'},
+ {"id":21,"brand":"VENUM","name":"Боксерські рукавички VENUM Challenger 4.0 Black Bronze","price":4018,"tag":"Хіт","image":"image/box.jpg","keywords":"бокс єдиноборства рукавички"}
 ];
 window.SPORT_PRODUCTS=products;
 const money=n=>new Intl.NumberFormat('uk-UA').format(n)+' ₴';
@@ -39,11 +40,10 @@ document.querySelectorAll('[data-products]').forEach(el=>{const catalog=el.close
 function getCart(){return JSON.parse(localStorage.getItem('sportana-cart')||'[]')};function setCart(v){localStorage.setItem('sportana-cart',JSON.stringify(v));updateCount()};function updateCount(){document.querySelectorAll('.cart-count').forEach(x=>x.textContent=getCart().reduce((s,i)=>s+i.qty,0))}updateCount();
 document.querySelectorAll('[data-search]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const q=form.querySelector('input').value.trim();location.href='catalog.html'+(q?'?search='+encodeURIComponent(q):'')}));
 const productId=Number(new URLSearchParams(location.search).get('id'))||1;const current=products.find(p=>p.id===productId)||products[0];
-const detail=document.querySelector('[data-product-detail]');if(detail){detail.innerHTML=`<div class="product-main-image"><img src="${current.image}" alt="${current.name}"></div><div class="product-detail"><span class="product-brand">${current.brand}</span><h1>${current.name}</h1><div class="price">${money(current.price)} ${current.old?`<span class="old-price">${money(current.old)}</span>`:''}</div><p>Легкий та зручний спортивний товар для щоденних тренувань і активного відпочинку.</p><b>Оберіть розмір</b><div class="sizes"><button type="button" data-size="S" aria-pressed="false">S</button><button type="button" data-size="M" aria-pressed="false">M</button><button type="button" data-size="L" aria-pressed="false">L</button><button type="button" data-size="XL" aria-pressed="false">XL</button></div><button class="button add-cart" data-add="${current.id}">Додати до кошика</button><ul class="feature-list"><li>✓ Безкоштовна доставка від 2000 ₴</li><li>✓ Обмін або повернення протягом 14 днів</li><li>✓ Оригінальна продукція</li></ul></div>`}
+const detail=document.querySelector('[data-product-detail]');if(detail){const boxingGlove=/бокс|рукавички/iu.test(`${current.name} ${current.keywords||''}`);const options=boxingGlove?['8 oz','10 oz','12 oz','14 oz','16 oz']:['S','M','L','XL'];detail.innerHTML=`<div class="product-main-image"><img src="${current.image}" alt="${current.name}"></div><div class="product-detail"><span class="product-brand">${current.brand}</span><h1>${current.name}</h1><div class="price">${money(current.price)} ${current.old?`<span class="old-price">${money(current.old)}</span>`:''}</div><p>Легкий та зручний спортивний товар для щоденних тренувань і активного відпочинку.</p><b>${boxingGlove?'Оберіть вагу':'Оберіть розмір'}</b><div class="sizes ${boxingGlove?'sizes-ounces':''}">${options.map(option=>`<button type="button" data-size="${option}" aria-pressed="false">${option}</button>`).join('')}</div><button class="button add-cart" data-add="${current.id}">Додати до кошика</button><ul class="feature-list"><li>✓ Безкоштовна доставка від 2000 ₴</li><li>✓ Обмін або повернення протягом 14 днів</li><li>✓ Оригінальна продукція</li></ul></div>`}
 document.addEventListener('click',e=>{const size=e.target.closest('.sizes [data-size]');if(size){detail?.querySelectorAll('[data-size]').forEach(button=>{button.classList.toggle('is-selected',button===size);button.setAttribute('aria-pressed',String(button===size))});return}const add=e.target.closest('[data-add]');if(add){const selectedSize=detail?.querySelector('[data-size].is-selected')?.dataset.size;if(!selectedSize){alert('Будь ласка, оберіть розмір.');return}const id=Number(add.dataset.add),cart=getCart(),found=cart.find(x=>x.id===id&&x.size===selectedSize);found?found.qty++:cart.push({id,qty:1,size:selectedSize});setCart(cart);add.textContent='Додано ✓';setTimeout(()=>add.textContent='Додати до кошика',1200)}const remove=e.target.closest('[data-remove]');if(remove){const id=Number(remove.dataset.remove),size=remove.dataset.size;setCart(getCart().filter(x=>x.id!==id||String(x.size||'')!==size));renderCart()}});
 function renderCart(){const list=document.querySelector('[data-cart-list]');if(!list)return;const totals=document.querySelectorAll('[data-total]'),cart=getCart();if(!cart.length){list.innerHTML='<h2>Ваш кошик порожній</h2><p><a href="catalog.html">Перейти до покупок →</a></p>';totals.forEach(x=>x.textContent='0 ₴');return}let total=0;list.innerHTML=cart.map(x=>{const p=products.find(k=>k.id===x.id);total+=p.price*x.qty;const size=x.size?`<p>Розмір: ${x.size}</p>`:'';return `<div class="cart-item"><img src="${p.image}" alt="${p.name}"><div class="cart-item-info"><b>${p.brand}</b><p>${p.name}</p>${size}<span class="price">${money(p.price)}</span><p>Кількість: ${x.qty}</p><button class="remove" data-remove="${p.id}" data-size="${x.size||''}">Видалити</button></div></div>`}).join('');totals.forEach(x=>x.textContent=money(total))}renderCart();
 
-// Пошук оновлюється одразу після кожного введеного символу.
 const findProducts=query=>{
   const tokens=normalize(query);
   if(!tokens.length)return products;
@@ -55,9 +55,18 @@ const findProducts=query=>{
 const catalogGrid=document.querySelector('.catalog-products [data-products]');
 const catalogTitle=document.querySelector('.catalog-products h1');
 const catalogCount=document.querySelector('.catalog-products .product-brand');
-const productCategories={1:['shoes'],2:['equipment'],3:['women','men'],4:['equipment'],5:['women','men'],6:['equipment'],7:['kids'],8:['equipment'],9:['shoes','kids'],10:['equipment'],11:['equipment'],12:['equipment'],13:['equipment'],14:['equipment'],15:['equipment'],16:['equipment'],17:['equipment'],18:['equipment'],19:['equipment'],20:['kids','shoes']};
+const productCategories={1:['shoes'],2:['equipment'],3:['women','men'],4:['equipment'],5:['women','men'],6:['equipment'],7:['kids'],8:['equipment'],9:['shoes','kids'],10:['equipment'],11:['equipment'],12:['equipment'],13:['equipment'],14:['equipment'],15:['equipment'],16:['equipment'],17:['equipment'],18:['equipment'],19:['equipment'],20:['kids','shoes'],21:['equipment']};
+const navigationCategories={
+  running:[1],fitness:[3,5,16,19],swim:[2,18],football:[6],
+  women:[3,5],men:[3,5],kids:[7,20],accessories:[4,9,18,19],
+  equipment:[2,4,6,8,10,11,12,13,14,15,16,17,18,19,21]
+};
+const navigationCategory=params.get('category');
 const filteredCatalogProducts=query=>{
   let found=findProducts(query);
+  if(navigationCategory&&navigationCategories[navigationCategory])found=found.filter(product=>navigationCategories[navigationCategory].includes(product.id));
+  if(params.get('new')==='1')found=found.filter(product=>product.tag==='Новинка');
+  if(params.get('sale')==='1')found=found.filter(product=>Boolean(product.old));
   const categories=[...document.querySelectorAll('[data-filter-category]:checked')].map(input=>input.dataset.filterCategory);
   const brands=[...document.querySelectorAll('[data-filter-brand]:checked')].map(input=>input.dataset.filterBrand);
   const prices=[...document.querySelectorAll('[data-filter-price]:checked')].map(input=>input.dataset.filterPrice);
@@ -79,6 +88,7 @@ const renderCatalogSearch=query=>{
 document.querySelectorAll('[data-filter-category],[data-filter-brand],[data-filter-price],.sort').forEach(control=>{
   control.addEventListener('change',()=>renderCatalogSearch(document.querySelector('[data-search] input')?.value||''));
 });
+if(catalogGrid)renderCatalogSearch(rawQuery);
 document.querySelectorAll('[data-search]').forEach(form=>{
   const input=form.querySelector('input');
   if(rawQuery)input.value=rawQuery;
@@ -99,8 +109,6 @@ document.querySelectorAll('[data-search]').forEach(form=>{
   input.addEventListener('blur',()=>setTimeout(()=>results.classList.remove('is-visible'),150));
 });
 
-// Основне джерело товарів — products.json. Масив вище залишається резервним
-// варіантом для запуску сторінки напряму з файлу без локального сервера.
 fetch('products.json')
   .then(response=>{if(!response.ok)throw new Error('Не вдалося завантажити products.json');return response.json()})
   .then(data=>{

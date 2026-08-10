@@ -1,4 +1,3 @@
-/* Local browser database for accounts and favourite products. */
 const dbKey = 'sportzone-users';
 const sessionKey = 'sportzone-session';
 const readUsers = () => JSON.parse(localStorage.getItem(dbKey) || '[]');
